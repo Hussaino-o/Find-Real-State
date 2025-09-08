@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Find Real Estate</title>
+    <style>
+      :root {
+        --brand-color: #0eaaa6;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .container {
+        width: 72%;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        .controler {
+          display: flex;
+          justify-content: left;
+          align-items: center;
+          gap: 10px;
+          flex-wrap: wrap;
+          background-color: black;
+          padding: 20px 30px;
+          input,
+          select {
+            border: none;
+            outline: none;
+            padding: 10px;
+            font-size: 14px;
+            border-radius: 2px;
+          }
+          .custom-selecter {
+            position: relative;
+            &::after {
+              content: "▼";
+              position: absolute;
+              top: 55%;
+              right: 10px;
+              transform: translateY(-50%);
+              font-size: 12px;
+              color: #777;
+            }
+            select {
+              color: #777;
+              padding-right: 30px;
+              appearance: none; /* يخفي السهم الافتراضي */
+              -webkit-appearance: none; /* للمتصفحات المبنية على WebKit */
+              -moz-appearance: none;
+            }
+          }
+
+          div {
+            display: flex;
+            span {
+              width: 30px;
+              background-color: #eeeeee;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              font-size: 14px;
+            }
+          }
+          button {
+            outline: none;
+            border: none;
+            border-radius: 2px;
+            padding: 10px;
+            font-size: 14px;
+            color: white;
+            background-color: var(--brand-color);
+            cursor: pointer;
+          }
+        }
+        .estats {
+          background-color: var(--brand-color);
+          color: white;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          flex-direction: column;
+          padding: 30px;
+          h3 {
+            font-weight: normal;
+            font-size: 27px;
+            margin: 0 0 0px;
+          }
+          p {
+            font-size: 15px;
+            font-style: italic;
+            text-align: center;
+          }
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="controler">
+        <input type="text" placeholder="City" />
+        <div class="custom-selecter">
+          <select name="" id="">
+            <option value="">Category</option>
+          </select>
+        </div>
+        <div class="custom-selecter">
+          <select name="" id="">
+            <option value="">Type</option>
+          </select>
+        </div>
+        <div>
+          <span>$</span>
+          <input type="number" placeholder="Min price" />
+        </div>
+        <div>
+          <span>$</span>
+          <input type="number" placeholder="Max price" />
+        </div>
+        <button>Search</button>
+      </div>
+      <div class="estats">
+        <h3>Find Your Dream</h3>
+        <p>
+          Fusce risus metus, placerat in consectetur eu, porttitor a est sed sed
+          dolor lorem cras adipiscing
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
